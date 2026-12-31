@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title details">
+  <title id="title">Valorant Mod Menu — interface concept</title>
+  <desc id="details">A static layout study. The Appearance panel shows a coral accent, a 100% interface scale and a compact layout.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".45">
+      <stop stop-color="#0b151e"/><stop offset=".7" stop-color="#182837"/><stop offset="1" stop-color="#0d1923"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#ff6565"/><stop offset="1" stop-color="#eb344f"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#9ebacb" stroke-opacity=".09"/>
+    </pattern>
+    <pattern id="hatch" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V9" stroke="#ffd0cc" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0H1200V460H0Z"/>
+  <path fill="url(#grid)" d="M0 0H1200V460H0Z"/>
+  <path fill="url(#red)" d="M798 0H1200V69L953 460H511Z"/>
+  <path fill="#fa4b59" d="M763 0H778L491 460H476Z"/>
+  <path fill="url(#hatch)" opacity=".55" d="M1100 0H1200V160L1012 460H813Z"/>
+  <path fill="none" stroke="#f4eee4" stroke-opacity=".65" d="M556 460 845 0M990 460 1200 125"/>
+  <path fill="#0c161e" opacity=".52" d="M0 400H187L231 356H496L430 460H0Z"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f3f0e9">
+    <g transform="translate(60 61)">
+      <path fill="#ff5363" d="M0 0H10L1 16H-9ZM16 0H26L17 16H7Z"/>
+      <text x="44" y="15" font-size="16" font-weight="700" letter-spacing="3.3">INTERFACE CONCEPT</text>
+    </g>
+    <g font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="81" letter-spacing="-3">
+      <text x="50" y="202">VALORANT</text>
+      <text x="50" y="285">MOD MENU</text>
+    </g>
+    <path d="M55 369H100" stroke="#ff5363" stroke-width="4"/>
+    <text x="116" y="375" fill="#c6d3db" font-size="18" letter-spacing="1.6" font-weight="700">01 / APPEARANCE</text>
+    <g transform="translate(589 53)">
+      <path fill="#080e18" opacity=".4" d="M14 16H537V344L511 370H14Z"/>
+      <path fill="#121e29" stroke="#405162" d="M0 0H523V328L497 354H0Z"/>
+      <path fill="#1e2d3b" d="M1 1H522V78H1Z"/>
+      <path fill="#ff5968" d="M0 0H6V78H0Z"/>
+      <g transform="translate(34 27)" stroke="#ff707c" stroke-width="2.5" fill="#1e2d3b">
+        <path d="M0 5H28M0 20H28"/><circle cx="9" cy="5" r="4"/><circle cx="20" cy="20" r="4"/>
+      </g>
+      <text x="81" y="49" font-size="28" font-weight="700">Appearance</text>
+      <g fill="#91a2ae"><path d="M448 31H457V40H448ZM465 31H474V40H465ZM482 31H491V40H482Z"/></g>
+      <path stroke="#354655" d="M34 166H490M34 254H490"/>
+      <g font-size="22" font-weight="600">
+        <text x="34" y="131">Accent color</text>
+        <text x="34" y="219">Interface scale</text>
+        <text x="34" y="307">Compact layout</text>
+      </g>
+      <circle cx="379" cy="123" r="19" fill="none" stroke="#f3f0e9" stroke-width="2"/>
+      <circle cx="379" cy="123" r="14" fill="#ff5968"/>
+      <circle cx="427" cy="123" r="14" fill="#6fe1ce"/>
+      <circle cx="475" cy="123" r="14" fill="#afa2ff"/>
+      <text x="263" y="217" font-size="19" fill="#cad6df">100%</text>
+      <path d="M326 210H489" stroke-width="6" stroke="#3b4e60"/>
+      <path d="M326 210H407" stroke-width="6" stroke="#ff5968"/>
+      <path d="M400 198H414V222H400Z" fill="#f3f0e9"/>
+      <rect x="436" y="283" width="54" height="29" rx="14.5" fill="#ff5968"/>
+      <circle cx="475" cy="297.5" r="10.5" fill="#fff"/>
+    </g>
+  </g>
+</svg>

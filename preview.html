@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appearance · Valorant Mod Menu</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b151e;color:#f3f0e9;font:1rem/1.5 Arial,Helvetica,sans-serif}
+main{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:clamp(16px,5vw,80px);background:linear-gradient(122deg,transparent 58%,#ff5363 58% 59%,transparent 59% 60%,#eb344f 60% 83%,transparent 83%),linear-gradient(#9ebacb12 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,#9ebacb12 1px,transparent 1px) 0 0/40px 40px}
+form{--accent:#ff5968;--gap:1em;width:100%;max-width:65rem;display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);align-items:center;gap:3rem}
+form:has(#mint:checked){--accent:#6fe1ce}
+form:has(#iris:checked){--accent:#afa2ff}
+form:has(#compact:checked){--gap:.65em}
+header{overflow-wrap:anywhere;background:#0b151ef7;padding:1.75rem;box-shadow:inset 4px 0 var(--accent)}
+h1{font:900 clamp(2rem,4.6vw,3.8rem)/1.02 'Arial Black',Arial,sans-serif;text-transform:uppercase;letter-spacing:-.04em;margin:1.25rem 0}
+p{margin:0;color:#cedae4}
+small{font-weight:bold;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+section{background:#121e29;box-shadow:12px 14px #080e1866;border:1px solid #495d69;min-width:0}
+form:has(#medium:checked) section{font-size:1.125rem}
+form:has(#large:checked) section{font-size:1.25rem}
+h2{font-size:1.5em;margin:0;padding:.65em 1em;border-left:5px solid var(--accent);background:#1e2d3b}
+fieldset,.row{border:0;border-bottom:1px solid #354655;margin:0 1.5em;padding:var(--gap) 0;min-width:0}
+fieldset{display:flex;flex-wrap:wrap;gap:.45em}
+legend{float:left;width:100%;padding:0 0 .25em;font-weight:bold}
+label,button{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;padding:.45em .7em;gap:.4em;font:inherit;color:inherit;border:1px solid #526576;background:#192937}
+input{accent-color:var(--accent);margin:0;width:1em;height:1em}
+label:has(:checked){border-color:var(--accent);background:#253442}
+label:has(:focus-visible),button:focus-visible{outline:2px solid white;outline-offset:3px}
+label:hover,button:hover{border-color:white}
+.row{display:flex;align-items:center;flex-wrap:wrap;gap:.7em;justify-content:space-between;border:0}
+.row label{padding-left:0;background:none;border:0}
+button{color:#0b151e;background:var(--accent);border:0;font-weight:bold}
+@media(max-width:850px){form{grid-template-columns:minmax(0,1fr);max-width:34rem;gap:1rem}header{padding:1.1rem}h1{font-size:clamp(1.5rem,5vw,2rem);margin:.5rem 0}fieldset,.row{margin:0 1em}}
+</style>
+</head>
+<body>
+<main>
+<form>
+<header>
+  <small>Interface concept / 01</small>
+  <h1>Valorant Mod Menu</h1>
+  <p>Try the appearance settings on this panel. Changes apply only to this page.</p>
+</header>
+<section aria-labelledby="appearance">
+  <h2 id="appearance">Appearance</h2>
+  <fieldset>
+    <legend>Accent color</legend>
+    <label><input type="radio" name="color" id="coral" checked>Coral</label>
+    <label><input type="radio" name="color" id="mint">Mint</label>
+    <label><input type="radio" name="color" id="iris">Iris</label>
+  </fieldset>
+  <fieldset>
+    <legend>Interface scale</legend>
+    <label><input type="radio" name="scale" id="normal" checked>100%</label>
+    <label><input type="radio" name="scale" id="medium">112.5%</label>
+    <label><input type="radio" name="scale" id="large">125%</label>
+  </fieldset>
+  <div class="row">
+    <label><input type="checkbox" id="compact" checked>Compact layout</label>
+    <button type="reset">Reset</button>
+  </div>
+</section>
+</form>
+</main>
+</body>
+</html>
