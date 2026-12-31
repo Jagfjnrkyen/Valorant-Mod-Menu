@@ -1,25 +1,47 @@
-**English** · [Русский](README.ru.md)
+<p align="center"><b>English</b> &nbsp; / &nbsp; <a href="README.ru.md">Русский</a></p>
 
 # Valorant Mod Menu
 
-![Interface concept with a coral accent, 100% scale and compact spacing](appearance.svg)
+**Sunset · UI preview 02** &nbsp; / &nbsp; [Gallery](#gallery) &nbsp; · &nbsp; [Try the menu](#try-the-menu) &nbsp; · &nbsp; [Controls](#controls)
 
-**Explore the menu design in your browser.** The [interactive preview](preview.html) lets you compare three accent colors, resize the controls and adjust the spacing. It runs offline as a single HTML file.
+Put the panel on the right to keep the courtyard in view, or move it left to open up the sightline across B Site. Switch between three Sunset locations while keeping the same colors, scale and spacing.
 
-## Try the layout
+[![Coral appearance panel on the right of Sunset’s Mid Courtyard](sunset.png)](sunset.png)
 
-1. Save [preview.html](preview.html) using **Download raw file** on GitHub, then open it in a browser.
-2. Select **Mint** and **125%** to see how larger controls fit on a narrow screen.
-3. Switch **Compact layout** off to add space between rows. **Reset** restores the original look.
+*The images show the browser prototype over Riot Games map captures. The preview runs independently of VALORANT.*
 
-Use **Tab** to move between groups, the **arrow keys** to change a selection and **Space** to toggle compact mode.
+## Gallery
 
-## Project scope
+| [![Mint layout controls over B Site](layout.png)](layout.png) | [![Iris scene selector inside B Main](scene.png)](scene.png) |
+| :--- | :--- |
+| **B Site · Mint** | **B Main · Iris** |
+| The panel sits on the left at 112.5%. Compact spacing keeps the larger controls together. | The opaque panel separates the lavender highlights from the warm lights in the room. |
 
-This branch contains a standalone HTML/CSS prototype and an [editable SVG mockup](appearance.svg). The controls only change the page. The preview has no game integration and requires no account or installer.
+Select a screenshot for the full-size view.
 
-The repository description mentions Aimbot, ESP, Wallhack and Advanced Visuals. This preview does not implement those features.
+## Try the menu
 
----
+1. Open [preview.html](preview.html) and choose **Download raw file** on GitHub.
+2. Open the saved file in your browser. The three backgrounds are built in, so the preview works offline.
+3. Under **Appearance**, select **Mint**. In **Layout**, choose **Left** and **112.5%**. Then select **B Site** in **Scene** to recreate the first gallery shot.
 
-Independent interface study. Unaffiliated with Riot Games.
+Try **Hide panel** to see how much of the scene you gain back. **Show panel** restores your settings. **Reset** takes you back to the coral theme in Mid Courtyard.
+
+## Controls
+
+| Panel | What changes |
+| :--- | :--- |
+| **Appearance** | Choose Coral, Mint or Iris. Make the panel opaque or dim the scene behind it. |
+| **Layout** | Position the menu on the left, in the center or on the right. Select 100%, 112.5% or 125% scale and adjust row spacing. |
+| **Scene** | Switch between the courtyard, B Site and the interior of B Main without resetting the panel. |
+
+On narrow screens the panel stays centered. Use **Tab** to move between control groups, **arrow keys** to choose an option and **Space** to flip a switch.
+
+<details>
+<summary><b>Design history and image credits</b></summary>
+
+The [first sketch](appearance.svg) explored color and spacing on a flat background. The second version adds three map views, placement controls and a way to compare the scene with and without the panel.
+
+Sunset images © Riot Games, from [VALORANT Patch 9.08](https://playvalorant.com/en-us/news/game-updates/valorant-patch-notes-9-08/). Independent fan project, unaffiliated with Riot Games.
+
+</details>
